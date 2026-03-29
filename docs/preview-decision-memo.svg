@@ -1,0 +1,23 @@
+<svg width="1600" height="900" viewBox="0 0 1600 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1600" height="900" rx="32" fill="#080E1A"/>
+  <rect x="48" y="48" width="1504" height="804" rx="24" fill="#0B1324" stroke="#16233E"/>
+  <text x="96" y="132" fill="#A78BFA" font-family="Arial, sans-serif" font-size="16" font-weight="700">Decision Memo</text>
+  <text x="96" y="190" fill="white" font-family="Arial, sans-serif" font-size="52" font-weight="800">Recommended path</text>
+  <rect x="96" y="246" width="964" height="144" rx="24" fill="#22103A" stroke="#5B21B6"/>
+  <text x="128" y="294" fill="#C4B5FD" font-family="Arial, sans-serif" font-size="16" font-weight="700">Recommendation</text>
+  <text x="128" y="338" fill="white" font-family="Arial, sans-serif" font-size="24" font-weight="700">Launch a narrow hybrid pricing pilot before committing to a full switch.</text>
+  <rect x="1100" y="246" width="316" height="144" rx="24" fill="#0F1A31" stroke="#1A2948"/>
+  <circle cx="1258" cy="318" r="48" fill="none" stroke="#FBBF24" stroke-width="12"/>
+  <text x="1236" y="327" fill="#FBBF24" font-family="Arial, sans-serif" font-size="28" font-weight="800">62</text>
+  <text x="1210" y="362" fill="#9DB0D3" font-family="Arial, sans-serif" font-size="14" font-weight="700">confidence</text>
+  <rect x="96" y="430" width="660" height="292" rx="24" fill="#0F1A31" stroke="#1A2948"/>
+  <text x="128" y="474" fill="#E5EAF7" font-family="Arial, sans-serif" font-size="22" font-weight="700">Critical Risks</text>
+  <text x="128" y="522" fill="#D3DCF2" font-family="Arial, sans-serif" font-size="18">• Billing complexity if the usage metric is hard to understand</text>
+  <text x="128" y="560" fill="#D3DCF2" font-family="Arial, sans-serif" font-size="18">• Revenue forecasting noise during the transition window</text>
+  <text x="128" y="598" fill="#D3DCF2" font-family="Arial, sans-serif" font-size="18">• Too little instrumentation to separate churn from packaging issues</text>
+  <rect x="796" y="430" width="620" height="292" rx="24" fill="#0F1A31" stroke="#1A2948"/>
+  <text x="828" y="474" fill="#E5EAF7" font-family="Arial, sans-serif" font-size="22" font-weight="700">Next Steps</text>
+  <text x="828" y="522" fill="#D3DCF2" font-family="Arial, sans-serif" font-size="18">1. Pick one metered dimension customers already understand</text>
+  <text x="828" y="560" fill="#D3DCF2" font-family="Arial, sans-serif" font-size="18">2. Pilot the model with a narrow customer cohort</text>
+  <text x="828" y="598" fill="#D3DCF2" font-family="Arial, sans-serif" font-size="18">3. Review retention, expansion, and billing friction after rollout</text>
+</svg>
