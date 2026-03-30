@@ -33,7 +33,7 @@ export default function LandingPage() {
                   <ArrowRight className="w-4 h-4" />
                 </Link>
                 <a
-                  href="https://github.com/simulacra-app/simulacra"
+                  href="https://github.com/Christos16/DecisionBoard"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center justify-center gap-2 h-11 px-6 rounded-lg border border-blue-500/15 bg-blue-500/5 hover:bg-blue-500/10 text-slate-300 hover:text-white font-medium text-sm transition-all"
@@ -181,7 +181,7 @@ export default function LandingPage() {
             <span className="text-slate-700 text-sm">· MIT License</span>
           </div>
           <div className="flex items-center gap-5 text-xs text-slate-700">
-            <a href="https://github.com/simulacra-app/simulacra" target="_blank" rel="noopener noreferrer" className="hover:text-slate-400 transition-colors flex items-center gap-1">
+            <a href="https://github.com/Christos16/DecisionBoard" target="_blank" rel="noopener noreferrer" className="hover:text-slate-400 transition-colors flex items-center gap-1">
               <Github className="w-3.5 h-3.5" />
               GitHub
             </a>
