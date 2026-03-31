@@ -43,16 +43,6 @@ That makes it more useful for founders, operators, product teams, and engineers 
 - Operators who want clearer decisions with explicit risks and next steps
 - Builders exploring structured AI workflows beyond generic chat interfaces
 
-## Preview
-
-Decision brief
-
-![Decision brief preview](./docs/preview-decision-brief.svg)
-
-Decision memo
-
-![Decision memo preview](./docs/preview-decision-memo.svg)
-
 ## What it does
 
 - Structured decision intake with options, constraints, and success criteria
@@ -68,11 +58,9 @@ Decision memo
 ### 1. Clone the repository
 
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/Christos16/DecisionBoard.git
 cd decisionboard
 ```
-
-If you have not renamed the GitHub repository yet, replace `<your-repo-url>` with the current repository URL.
 
 ### 2. Install dependencies
 
@@ -185,7 +173,6 @@ Near-term areas we want to improve:
 decisionboard/
 ├── app/
 ├── components/
-├── docs/
 ├── hooks/
 ├── lib/
 ├── tests/
