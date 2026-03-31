@@ -31,7 +31,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
 
             <div className="flex items-center gap-1">
               <a
-                href="https://github.com/simulacra-app/simulacra"
+                href="https://github.com/Christos16/DecisionBoard"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex items-center gap-1.5 h-8 px-3 rounded-md text-zinc-400 hover:text-zinc-100 hover:bg-white/6 text-sm transition-all"

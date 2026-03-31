@@ -1,7 +1,7 @@
 'use client'
 
-import { useState } from 'react'
-import { useRouter } from 'next/navigation'
+import { useState, useEffect } from 'react'
+import { useRouter, useSearchParams } from 'next/navigation'
 import { Button } from '@/components/ui/button'
 import { Input } from '@/components/ui/input'
 import { Textarea } from '@/components/ui/textarea'
@@ -12,11 +12,11 @@ import { cn } from '@/lib/utils'
 
 const REVIEW_TYPES = [
   {
-    label: 'Pricing Review',
-    decision: 'Should we move from per-seat pricing to a hybrid pricing model?',
-    options: '1. Keep pure per-seat pricing\n2. Move to hybrid pricing\n3. Switch fully to usage-based pricing',
-    constraints: 'Need predictable revenue for the next 2 quarters. Sales team is trained on current packaging.',
-    successCriteria: 'Increase net revenue retention without increasing churn or breaking revenue forecasting.',
+    label: 'Build vs Buy — Payments',
+    decision: 'Should we build our own payment infrastructure or stay on Stripe and absorb the 2.9% fee as we scale?',
+    options: '1. Stay on Stripe and negotiate volume pricing\n2. Build in-house payment processing on Adyen + own tokenization\n3. Hybrid — Stripe for subscriptions, in-house for marketplace payouts',
+    constraints: '2 backend engineers available for this project. PCI-DSS compliance required if we handle card data directly. Currently processing $380K/month with 2.9% + 30c per transaction.',
+    successCriteria: 'Reduce payment processing cost below 1.5% within 12 months without increasing engineering headcount beyond 1 additional FTE. Zero payment downtime during migration.',
   },
   {
     label: 'Product Bet',
@@ -34,8 +34,15 @@ const REVIEW_TYPES = [
   },
 ]
 
+const EXAMPLE_MAP: Record<string, number> = {
+  payments: 0,
+  product: 1,
+  hiring: 2,
+}
+
 export function SimulationForm({ hasApiKey }: { hasApiKey: boolean }) {
   const router = useRouter()
+  const searchParams = useSearchParams()
   const [decision, setDecision] = useState('')
   const [options, setOptions] = useState('')
   const [constraints, setConstraints] = useState('')
@@ -45,6 +52,13 @@ export function SimulationForm({ hasApiKey }: { hasApiKey: boolean }) {
   const [agentCount, setAgentCount] = useState<number[]>([6])
   const [loading, setLoading] = useState(false)
   const [error, setError] = useState<string | null>(null)
+
+  useEffect(() => {
+    const example = searchParams.get('example')
+    if (example && example in EXAMPLE_MAP) {
+      applyExample(REVIEW_TYPES[EXAMPLE_MAP[example]])
+    }
+  }, []) // eslint-disable-line react-hooks/exhaustive-deps
 
   async function handleSubmit(e: React.FormEvent) {
     e.preventDefault()

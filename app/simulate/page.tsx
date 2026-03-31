@@ -1,3 +1,4 @@
+import { Suspense } from 'react'
 import Link from 'next/link'
 import { ChevronLeft, Terminal } from 'lucide-react'
 import { SimulationForm } from '@/components/SimulationForm'
@@ -91,7 +92,9 @@ export default function SimulatePage() {
 
         {/* Form */}
         <div className="rounded-xl border border-white/7 bg-white/[0.02] p-6 sm:p-8">
-          <SimulationForm hasApiKey={apiKeySet} />
+          <Suspense>
+            <SimulationForm hasApiKey={apiKeySet} />
+          </Suspense>
         </div>
 
         <p className="text-center text-xs text-zinc-700 mt-6 font-mono">
